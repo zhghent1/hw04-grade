@@ -3,13 +3,13 @@ const score = 87;
 let grade;
 
 if (score >= 91) {
-    grade -"A";
+    grade ="A";
 } else if (score >= 81) {
-    grade = "B";
+    grade ="B";
 } else if(score >= 71) {
     grade ="C";
 } else if(score >= 61) {
-    grade = "D";
+    grade ="D";
 } else if(score >= 51) {
     grade ="E";
 } else {
